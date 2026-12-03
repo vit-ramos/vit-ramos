@@ -10,19 +10,22 @@ My current focus is where software engineering meets generative AI: LLM, RAG and
 
 ## 🔭 Featured project
 
-### [InvestDocs AI](https://github.com/vit-ramos/investdocs-ai) · 🚧 work in progress
+### [InvestDocs AI](https://github.com/vit-ramos/investdocs-ai) · 🚧 in active development
 A RAG assistant and agent that answers questions about Brazilian investment fund documents (fact sheets, bylaws, monthly reports), **always citing its sources** and declining to answer when there is no evidence.
 
 `Python` `FastAPI` `LangGraph` `PostgreSQL/pgvector` `Pydantic` `Ragas` `Langfuse` `Docker` `GitHub Actions`
 
-- Hybrid search (vector + BM25) with reranking
-- LangGraph agent with tool calling and structured outputs
-- Evaluation with Ragas on a golden set of real documents
-- Per-query tracing of latency, tokens and cost
+**Roadmap (in progress):**
+- [ ] Ingestion of real fund PDFs into PostgreSQL/pgvector
+- [ ] `POST /ask` API with answers and source citations (document, page, excerpt)
+- [ ] Hybrid search (vector + Postgres full-text) with cross-encoder reranking
+- [ ] LangGraph agent with tool calling, structured outputs and a no-evidence refusal guardrail
+- [ ] Ragas evaluation on a golden set of real documents
+- [ ] Per-query tracing of latency, tokens and cost with Langfuse
 
 ## 🛠️ Tech stack
 
-**AI & ML:** LLMs · RAG · AI Agents · LangGraph · LangChain · embeddings · LLM evaluation (Ragas, LLM-as-judge) · Hugging Face · PyTorch · scikit-learn · pandas
+**AI & ML** (professional use + postgraduate coursework)**:** LLMs · RAG · AI Agents · LangGraph · LangChain · embeddings · LLM evaluation (Ragas, LLM-as-judge) · Hugging Face · PyTorch · scikit-learn · pandas
 
 **Engineering:** Python · C# · .NET · FastAPI · Pydantic · REST APIs · messaging · pytest · Docker · CI/CD · Angular · React · TypeScript
 
