@@ -1,41 +1,41 @@
-# Olá, eu sou o Vitor 👋
+# Hi, I'm Vitor 👋
 
-**Software Engineer (Python, C#/.NET) · AI Engineering: LLMs, RAG e agentes de IA** · São Paulo, Brasil
+**Software Engineer (Python, C#/.NET) · AI Engineering: LLMs, RAG & AI agents** · São Paulo, Brazil
 
-Tenho 3+ anos construindo e sustentando sistemas críticos no setor financeiro. Hoje sou Analista de Sistemas Pleno no **Banco Safra**, onde desenvolvo APIs REST e aplicações web em C#/.NET, Angular e React para a vertical de investimentos.
+I have 3+ years of experience building and maintaining business-critical systems in the financial sector. I'm currently a Software Engineer (Systems Analyst) at **Banco Safra**, where I build REST APIs and web applications with C#/.NET, Angular and React for the investments division.
 
-Meu foco atual é a interseção entre engenharia de software e IA generativa: aplicações com LLMs, RAG e agentes em que arquitetura, avaliação de qualidade, observabilidade e custo são requisitos desde o início, não só no protótipo.
+My current focus is where software engineering meets generative AI: LLM, RAG and agent applications where architecture, quality evaluation, observability and cost are requirements from day one, not just in the prototype.
 
-> A maior parte do meu código profissional fica no GitLab corporativo, por isso o gráfico de contribuições daqui é tímido. Este perfil reúne meus projetos pessoais.
+> Most of my professional code lives in my employer's private GitLab, so my contribution graph here is quiet. This profile collects my personal projects.
 
-## 🔭 Projeto em destaque
+## 🔭 Featured project
 
-### [InvestDocs AI](https://github.com/vit-ramos/investdocs-ai) · 🚧 em construção
-Assistente com RAG e agente que responde perguntas sobre documentos de fundos de investimento brasileiros (lâminas, regulamentos, informes), **sempre citando a fonte** e recusando responder quando não há evidência.
+### [InvestDocs AI](https://github.com/vit-ramos/investdocs-ai) · 🚧 work in progress
+A RAG assistant and agent that answers questions about Brazilian investment fund documents (fact sheets, bylaws, monthly reports), **always citing its sources** and declining to answer when there is no evidence.
 
 `Python` `FastAPI` `LangGraph` `PostgreSQL/pgvector` `Pydantic` `Ragas` `Langfuse` `Docker` `GitHub Actions`
 
-- Busca híbrida (vetorial + BM25) com reranking
-- Agente LangGraph com tool calling e structured outputs
-- Avaliação com Ragas em golden set de documentos reais
-- Tracing de latência, tokens e custo por consulta
+- Hybrid search (vector + BM25) with reranking
+- LangGraph agent with tool calling and structured outputs
+- Evaluation with Ragas on a golden set of real documents
+- Per-query tracing of latency, tokens and cost
 
-## 🛠️ Stack
+## 🛠️ Tech stack
 
-**IA & ML:** LLMs · RAG · AI Agents · LangGraph · LangChain · embeddings · avaliação de LLMs (Ragas, LLM-as-judge) · Hugging Face · PyTorch · scikit-learn · pandas
+**AI & ML:** LLMs · RAG · AI Agents · LangGraph · LangChain · embeddings · LLM evaluation (Ragas, LLM-as-judge) · Hugging Face · PyTorch · scikit-learn · pandas
 
-**Engenharia:** Python · C# · .NET · FastAPI · Pydantic · APIs REST · mensageria · pytest · Docker · CI/CD · Angular · React · TypeScript
+**Engineering:** Python · C# · .NET · FastAPI · Pydantic · REST APIs · messaging · pytest · Docker · CI/CD · Angular · React · TypeScript
 
-**Dados & Cloud:** PostgreSQL/pgvector · SQL · MongoDB · AWS
+**Data & Cloud:** PostgreSQL/pgvector · SQL · MongoDB · AWS
 
-## 🎓 Formação
+## 🎓 Education
 
-- Pós-graduação em Ciência de Dados e Inteligência Artificial · Instituto Mauá de Tecnologia
-- Tecnólogo em Análise e Desenvolvimento de Sistemas · São Paulo Tech School
-- Bacharelado em Biotecnologia · Universidade de São Paulo (USP)
+- Postgraduate degree in Data Science and Artificial Intelligence · Instituto Mauá de Tecnologia
+- Associate degree in Systems Analysis and Development · São Paulo Tech School
+- Bachelor's degree in Biotechnology · University of São Paulo (USP)
 
-🌎 Português (nativo) · Inglês (fluente) · Espanhol (intermediário)
+🌎 Portuguese (native) · English (fluent) · Spanish (intermediate)
 
-## 📫 Contato
+## 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vitor--maciel--ramos-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitor-maciel-ramos/)
